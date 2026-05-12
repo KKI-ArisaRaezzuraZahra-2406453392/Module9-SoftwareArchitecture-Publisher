@@ -14,3 +14,7 @@
 ## Sending and processing event
 > When the publisher is run, it sends events to the message broker. These events then are consumed and processed by the subscriber. 
 ![Running Subscriber and Publisher](./assets/TerminalProcessEvent.png)
+
+## Monitoring chart based on publisher
+> The spike happen on the Message Rates meaning that since Publisher is designed to send 5 events in a very short burst and then terminate, the broker registers a sudden influx of data. The chart jumps from zero to a higher value to represent these incoming packets, and then drops back down once the program finishes its execution.
+![Chart After Running Publisher](./assets/ChartMonitoring1.png)
