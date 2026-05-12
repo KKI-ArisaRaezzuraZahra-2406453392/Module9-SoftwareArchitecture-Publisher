@@ -10,3 +10,7 @@
 
 ## Running RabbitMQ as message broker
 ![Initialize RabbitMQ](./assets/RabbitMQInit.jpeg)
+
+## Sending and processing event
+> When the publisher is run, it sends events to the message broker. These events then are consumed and processed by the subscriber. 
+![Running Subscriber and Publisher](./assets/TerminalProcessEvent.png)
