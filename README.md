@@ -13,8 +13,10 @@
 
 ## Sending and processing event
 > When the publisher is run, it immediately creates five specific data packets called "events." These events then got send across the network to the RabbitMQ message broker. Because the subscriber is already connected and listening, it instantly receive these events arriving at the broker, pulls them in, and prints the confirmation messages to the console. This demonstrates how information can be passed between two completely separate programs using a middleman. 
+
 ![Running Subscriber and Publisher](./assets/TerminalProcessEvent.png)
 
 ## Monitoring chart based on publisher
 > Every time the publisher is runned, a sharp spike appears on the Message Rates chart. This spike happen because the publisher is programmed to send all five events in a very fast burst before turning itself off. Since the data are send all at once, the broker registers a sudden influx of traffic. The chart jumps from zero to a higher value to represent these incoming packets, and then drops back down once the program finishes its execution.
+
 ![Chart After Running Publisher](./assets/ChartMonitoring1.png)
